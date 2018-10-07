@@ -1,7 +1,7 @@
 sensors.yaml
 
-`  - platform: mqtt`
-    `name: "SDM630_ActivePowerL1"`
-    `state_topic: "stat/SDM630/STATUS10"`
-    `value_template: "{{ value_json['StatusSNS']['ENERGY'].ActivePower[0]}}"`
-    `unit_of_measurement: 'W'`
+`  - platform: mqtt` <br />
+    `name: "SDM630_ActivePowerL1"`<br />
+    `state_topic: "stat/SDM630/STATUS10"`<br />
+    `value_template: "{{ value_json['StatusSNS']['ENERGY'].ActivePower[0]}}"`<br />
+    `unit_of_measurement: 'W'<br />
